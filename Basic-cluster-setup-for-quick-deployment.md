@@ -46,7 +46,7 @@ metadata:
 spec:
   acme:
     server: https://acme-staging-v02.api.letsencrypt.org/directory
-    email: jens.vdwiel@gmail.com # replace for your valid email
+    email: <YOUR_EMAIL> # replace for your valid email
     privateKeySecretRef:
       name: letsencrypt-staging
     solvers:
@@ -70,7 +70,7 @@ metadata:
 spec:
   acme:
     server: https://acme-v02.api.letsencrypt.org/directory
-    email: jens.vdwiel@gmail.com # replace for your valid email
+    email: <YOUR_EMAIL> # replace for your valid email
     privateKeySecretRef:
       name: letsencrypt-production
     solvers:
