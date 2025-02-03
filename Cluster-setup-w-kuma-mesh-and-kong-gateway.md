@@ -155,7 +155,7 @@ metadata:
 spec:
   acme:
     server: https://acme-staging-v02.api.letsencrypt.org/directory
-	# Replace with your value
+    # Replace with your value
     email: <YOUR_EMAIL>
     privateKeySecretRef:
       name: letsencrypt-staging
@@ -173,7 +173,7 @@ metadata:
 spec:
   acme:
     server: https://acme-v02.api.letsencrypt.org/directory
-	# Replace with your value
+    # Replace with your value
     email: <YOUR_EMAIL>
     privateKeySecretRef:
       name: letsencrypt-production
