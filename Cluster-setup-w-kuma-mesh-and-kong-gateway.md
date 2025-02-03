@@ -103,6 +103,16 @@ kubectl label namespace kong kuma.io/sidecar-injection=enabled
 ```shell
 kubectl rollout restart -n kong deployment kong-gateway kong-controller
 ```
+## Install longhorn
+#### Add the Longhorn helm repository:
+```sh
+helm repo add longhorn https://charts.longhorn.io
+helm repo update
+```
+#### Install longhorn
+```shell
+helm install longhorn longhorn/longhorn --namespace longhorn-system --create-namespace --version 1.8.0
+```
 ## Install ExternalDNS with Cloudflare
 - **ExternalDNS** automates the management of DNS records based on your Kubernetes resources.
 #### Add the Bitnami Helm repository:
@@ -155,7 +165,7 @@ metadata:
 spec:
   acme:
     server: https://acme-staging-v02.api.letsencrypt.org/directory
-    # Replace with your value
+	# Replace with your value
     email: <YOUR_EMAIL>
     privateKeySecretRef:
       name: letsencrypt-staging
@@ -173,7 +183,7 @@ metadata:
 spec:
   acme:
     server: https://acme-v02.api.letsencrypt.org/directory
-    # Replace with your value
+	# Replace with your value
     email: <YOUR_EMAIL>
     privateKeySecretRef:
       name: letsencrypt-production
@@ -191,7 +201,7 @@ metadata:
 spec:
   acme:
     server: https://acme-v02.api.letsencrypt.org/directory
-    # Replace with your value
+	# Replace with your value
     email: <YOUR_EMAIL>
     privateKeySecretRef:
       name: dns-issuer
